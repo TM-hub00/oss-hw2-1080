@@ -1,3 +1,3 @@
 project: oss-hw2-1080
 owner: rohtaemin
-status: main-rohtaemin
+status: merged-1080 by rohtaemin
